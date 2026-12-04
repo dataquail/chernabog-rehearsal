@@ -4,21 +4,21 @@
   "workspaces": {
     "": {
       "dependencies": {
-        "@chernabog/recipes": "0.6.0",
-        "@chernabog/sdk": "0.13.0",
+        "@chernabog/recipes": "0.8.0",
+        "@chernabog/sdk": "0.15.0",
       },
       "devDependencies": {
-        "@chernabog/core": "1.4.0",
+        "@chernabog/core": "2.1.0",
         "effect": "4.0.5",
       },
     },
   },
   "packages": {
-    "@chernabog/core": ["@chernabog/core@1.4.0", "", { "peerDependencies": { "effect": "4.0.5" } }, "sha512-hz60zQeV2kPxHv37d5yzT7eEWuUTXfvwsOEDPdlJqnOWIKda1b+e8RvG1Yds3UEJgEtHIkywaDHgVDr6rpwLTA=="],
+    "@chernabog/core": ["@chernabog/core@2.1.0", "", { "peerDependencies": { "effect": "4.0.5" } }, "sha512-J7Of1v+33Ie8DEp2scBySLgI+yOdHohcpkoRk6QdZxukpvNnkKp3CEVnAAQONwrFms58AMkaji4hxdh5s7LRlA=="],
 
-    "@chernabog/recipes": ["@chernabog/recipes@0.6.0", "", { "peerDependencies": { "@chernabog/core": "^1.1.0", "@chernabog/sdk": ">=0.13.0 <0.14.0" } }, "sha512-FRgX9Y4ovuVbwjVtjQ4v5rygKgXU+SC1T+Lu3tgRt/STImY6GutVN40WmrgsIN3g1Gt6U5yLGd27YK9038Gjiw=="],
+    "@chernabog/recipes": ["@chernabog/recipes@0.8.0", "", { "peerDependencies": { "@chernabog/core": "^2.0.0", "@chernabog/sdk": ">=0.15.0 <0.16.0" } }, "sha512-xlPx5wTvotjn23xTr/FYzrAAmD1cx9QnLoOvbHeZg6reGQ1lzh8LQslO3CO0PHjyud8Mh7T6eYqW2Ij5yeqm/A=="],
 
-    "@chernabog/sdk": ["@chernabog/sdk@0.13.0", "", { "peerDependencies": { "@chernabog/core": "^1.0.0", "effect": "4.0.5" } }, "sha512-YmjrQkPcTGpCO6/7UGHxQpXL1fV/r14JpzJlG8SOk8Y2mXJi/A31CK6seYZgdo2q2GXUNby4Yp6HPU/X24Sdbw=="],
+    "@chernabog/sdk": ["@chernabog/sdk@0.15.0", "", { "peerDependencies": { "@chernabog/core": "^2.0.0", "effect": "4.0.5" } }, "sha512-3T3jDRc5tkY/TntQO6+8+NFqkjKywbJo2vWxoglZjE3PBVJVU5R7aIrvSEXRPYBzpgJba2cB0EjVtkxZ9Nt39g=="],
 
     "effect": ["effect@4.0.5", "", {}, "sha512-BY4/28NlpOd99yzmV741xbVGmp+1U7tks4oB7F/Png64bTa5tm5eCA6W0RiXsnuLDDoJpjfVSo4Dnq4BZb/89Q=="],
   }

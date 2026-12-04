@@ -16,7 +16,8 @@ settings:
 
   # Run in a fresh worktree before the agent starts. null for none.
   install: null
-  reviewers: [data-quail]
+  # The reviewer App reviews through its chernabog review check (#477).
+  reviewers: [app:reviewer]
 
   # Commands the change must pass before its pull request opens.
   localGate: []
@@ -94,20 +95,37 @@ settings:
 #   parkedLeaseTtl: 3 days
 #   leaseRenewEvery: 30 minutes
 
-# implement and address-review run on GitHub Actions as CHERNABOG_TOKEN's login
-# (zacharyweidenbach), the author; review runs on a daemon as data-quail, whom
-# implement asks: CI acts as one login (chernabog#465). Both CI flows end their
-# job while the pull request's CI runs, and a finished CI run starts the next
-# (chernabog#513); address-review reads phases, so data-quail's review
-# asking for changes wakes it through the phase announcement.
+# Every flow runs on GitHub Actions as one of the team's two GitHub Apps
+# (chernabog#477): the author implements, addresses reviews and merges an
+# approved auto:ship pull request (land); the reviewer reviews through its
+# chernabog review check, which main requires. Each run job takes its App's
+# token from the App's Environment.
+apps:
+  author: { id: 5714322, slug: chernabog-author }
+  reviewer: { id: 5714350, slug: chernabog-review }
+
+personas:
+  - chernabog-author[bot]
+  - chernabog-review[bot]
+
 flows:
   implement:
+    as: author
     from: "@chernabog/recipes/implement"
   address-review:
+    as: author
     from: "@chernabog/recipes/address-review"
+  land:
+    as: author
+    from: "@chernabog/recipes/land"
   review:
+    as: reviewer
     agents: { reviewer: claude }
     from: "@chernabog/recipes/review"
+  re-review:
+    as: reviewer
+    agents: { reviewer: claude }
+    from: "@chernabog/recipes/re-review"
 
 ci:
-  flows: [implement, address-review]
+  flows: [implement, address-review, land, review, re-review]
