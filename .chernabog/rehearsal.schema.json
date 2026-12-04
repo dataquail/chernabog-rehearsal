@@ -185,6 +185,8 @@
             "cancelled",
             "superseded",
             "lost",
+            "ended-at-park",
+            "interrupted",
             "running"
           ]
         },

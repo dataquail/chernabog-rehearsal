@@ -1,11 +1,11 @@
 {
   "private": true,
   "dependencies": {
-    "@chernabog/recipes": "0.6.0",
-    "@chernabog/sdk": "0.13.0"
+    "@chernabog/recipes": "0.8.0",
+    "@chernabog/sdk": "0.15.0"
   },
   "devDependencies": {
-    "@chernabog/core": "1.4.0",
+    "@chernabog/core": "2.1.0",
     "effect": "4.0.5"
   }
 }
