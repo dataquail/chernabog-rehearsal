@@ -8,13 +8,13 @@
         "@chernabog/sdk": "0.15.0",
       },
       "devDependencies": {
-        "@chernabog/core": "2.1.0",
+        "@chernabog/core": "2.1.1",
         "effect": "4.0.5",
       },
     },
   },
   "packages": {
-    "@chernabog/core": ["@chernabog/core@2.1.0", "", { "peerDependencies": { "effect": "4.0.5" } }, "sha512-J7Of1v+33Ie8DEp2scBySLgI+yOdHohcpkoRk6QdZxukpvNnkKp3CEVnAAQONwrFms58AMkaji4hxdh5s7LRlA=="],
+    "@chernabog/core": ["@chernabog/core@2.1.1", "", { "peerDependencies": { "effect": "4.0.5" } }, "sha512-VyEAEVMzVXpG33iWr+XXEHBUEA6sa0W+hWKPF0YRV97/60Wj8MA+QBW2COhb4gcTV7tCXtJmhPtx/J9CwY+x7A=="],
 
     "@chernabog/recipes": ["@chernabog/recipes@0.8.0", "", { "peerDependencies": { "@chernabog/core": "^2.0.0", "@chernabog/sdk": ">=0.15.0 <0.16.0" } }, "sha512-xlPx5wTvotjn23xTr/FYzrAAmD1cx9QnLoOvbHeZg6reGQ1lzh8LQslO3CO0PHjyud8Mh7T6eYqW2Ij5yeqm/A=="],
 
